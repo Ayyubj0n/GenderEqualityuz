@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гендерное равенство в Узбекистане</title>
+    <!-- Подключаем Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Подключаем шрифты Montserrat и Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <canvas id="girihCanvas"></canvas>
+
+
+    <div class="center-vignette"></div>
+
+
+    <main class="slides-container">
+
+        <!-- СЛАЙД 1: ТИТУЛЬНЫЙ -->
+        <section class="slide active" data-index="0">
+            <div class="stagger-1 mb-6">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.35em] uppercase text-champagne">
+                    УЗБЕКИСТАН
+                </span>
+            </div>
+            <h1 class="stagger-2 font-display font-extrabold text-center text-4xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight leading-[1.05] text-white max-w-5xl float-infinite">
+                ГЕНДЕРНОЕ<br>РАВЕНСТВО
+            </h1>
+        </section>
+
+       
+        <section class="slide" data-index="1">
+            <div class="stagger-1 mb-10 sm:mb-14">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.3em] uppercase text-champagne">
+                    ЗАКОНОДАТЕЛЬНЫЙ ФУНДАМЕНТ
+                </span>
+            </div>
+
+            <div class="stagger-2 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 w-full max-w-4xl">
+                
+                <div class="glass-card p-8 sm:p-12 flex flex-col items-center justify-center text-center float-infinite">
+                    <div class="font-display font-black text-7xl sm:text-8xl md:text-9xl gradient-gold-white leading-none" data-count-target="56">
+                        56
+                    </div>
+                    <div class="accent-hairline my-6"></div>
+                    <div class="font-light text-base sm:text-lg text-white/80 tracking-wide">
+                        Статья Конституции РУз
+                    </div>
+                </div>
+
+              
+                <div class="glass-card p-8 sm:p-12 flex flex-col items-center justify-center text-center float-infinite-delay-1">
+                    <div class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-white leading-tight">
+                        Специальный закон
+                    </div>
+                    <div class="accent-hairline my-6"></div>
+                    <div class="font-light text-sm sm:text-base text-white/75 leading-relaxed max-w-sm">
+                        «О гарантиях равных прав и возможностей для женщин и мужчин»
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="slide" data-index="2">
+            <div class="stagger-1 mb-6">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.3em] uppercase text-champagne">
+                    ИНСТИТУТЫ И СТРАТЕГИЯ
+                </span>
+            </div>
+
+            <div class="stagger-2 text-center float-infinite">
+                <div class="font-display font-black text-7xl sm:text-8xl md:text-9xl gradient-gold-white tracking-tight leading-none" data-count-target="2030">
+                    2030
+                </div>
+                <p class="mt-4 font-light text-base sm:text-xl text-white/80 tracking-wide">
+                    Стратегия гендерного равенства <span class="text-champagne mx-2">•</span> Цель № 25
+                </p>
+            </div>
+
+            <div class="stagger-3 mt-12 sm:mt-14 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 w-full max-w-4xl">
+                <div class="glass-card px-7 py-5 w-full sm:w-auto flex-1 text-center">
+                    <div class="font-display font-semibold text-sm sm:text-base text-champagne">
+                        Указ № УП-208
+                    </div>
+                    <div class="mt-1.5 font-light text-xs sm:text-sm text-white/75">
+                        Комитет семьи и женщин при Кабмине
+                    </div>
+                </div>
+
+                <div class="glass-card px-7 py-5 w-full sm:w-auto flex-1 text-center">
+                    <div class="font-display font-semibold text-sm sm:text-base text-emerald-400">
+                        НИИ семьи и гендера
+                    </div>
+                    <div class="mt-1.5 font-light text-xs sm:text-sm text-white/75">
+                        Научная база реформ
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="slide" data-index="3">
+            <div class="stagger-1 mb-10 sm:mb-14">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.3em] uppercase text-champagne">
+                    ПОЛИТИКА И УПРАВЛЕНИЕ
+                </span>
+            </div>
+
+            <div class="stagger-2 grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl">
+              
+                <div class="glass-card p-8 sm:p-10 text-center flex flex-col items-center justify-center float-infinite">
+                    <div class="font-display font-black text-5xl sm:text-6xl lg:text-7xl gradient-emerald-white" data-count-target="40" data-count-suffix="%">
+                        40%
+                    </div>
+                    <div class="mt-4 font-light text-sm sm:text-base text-white/75 leading-snug">
+                        Квота женщин в партийных списках
+                    </div>
+                </div>
+
+             
+                <div class="glass-card p-8 sm:p-10 text-center flex flex-col items-center justify-center float-infinite-delay-1">
+                    <div class="font-display font-black text-4xl sm:text-5xl lg:text-6xl gradient-gold-white tracking-tight">
+                        ТОП-50
+                    </div>
+                    <div class="mt-4 font-light text-sm sm:text-base text-white/75 leading-snug">
+                        Стран мира по росту представительства
+                    </div>
+                </div>
+
+          
+                <div class="glass-card p-8 sm:p-10 text-center flex flex-col items-center justify-center float-infinite-delay-2">
+                    <div class="font-display font-black text-4xl sm:text-5xl lg:text-6xl text-white tracking-tight">
+                        2 000+
+                    </div>
+                    <div class="mt-4 font-light text-sm sm:text-base text-white/75 leading-snug">
+                        Женщин на руководящих постах
+                    </div>
+                </div>
+            </div>
+        </section><section class="slide" data-index="4">
+            <div class="stagger-1 mb-6">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.3em] uppercase text-champagne">
+                    ОБРАЗОВАНИЕ
+                </span>
+            </div>
+            <div class="stagger-2 text-center float-infinite">
+                <div class="font-display font-black text-5xl sm:text-7xl md:text-8xl tracking-tight flex items-center justify-center gap-4 sm:gap-7">
+                    <span class="text-white/40 font-extrabold">37%</span>
+                    <span class="text-champagne font-light">→</span>
+                    <span class="gradient-emerald-white" data-count-start="37" data-count-target="49" data-count-suffix="%">49%</span>
+                </div>
+                <p class="mt-4 font-light text-base sm:text-xl text-white/80">
+                    Доля девушек в вузах Узбекистана
+                </p>
+            </div>
+
+            <div class="stagger-3 mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 w-full max-w-5xl">
+                <div class="glass-card p-6 text-center">
+                    <div class="font-display font-extrabold text-xl sm:text-2xl text-champagne">
+                        <span data-count-target="200">200</span> млрд сум/год
+                    </div>
+                    <div class="mt-2 font-light text-xs sm:text-sm text-white/75">
+                        Бесплатная магистратура
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 text-center">
+                    <div class="font-display font-extrabold text-xl sm:text-2xl text-white">
+                        2 000 + 500
+                    </div>
+                    <div class="mt-2 font-light text-xs sm:text-sm text-white/75">
+                        Ежегодные квоты в вузы
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 text-center">
+                    <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">
+                        100% грант
+                    </div>
+                    <div class="mt-2 font-light text-xs sm:text-sm text-white/75">
+                        Колледжи и техникумы
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="slide" data-index="5">
+            <div class="stagger-1 mb-10 sm:mb-14">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.3em] uppercase text-champagne">
+                    ТРУДОВОЙ КОДЕКС
+                </span>
+            </div>
+            <div class="stagger-2 grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl">
+                <!-- Карточка 1 -->
+                <div class="glass-card p-8 sm:p-10 flex flex-col justify-between text-left float-infinite">
+                    <div class="w-10 h-[2px] bg-emerald-400/80 mb-8"></div>
+                    <div>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white leading-snug">
+                            Равная оплата
+                        </h3>
+                        <p class="mt-3 font-light text-sm sm:text-base text-white/70 leading-relaxed">
+                            За равный труд и квалификацию
+                        </p></div></div>
+
+                <div class="glass-card p-8 sm:p-10 flex flex-col justify-between text-left float-infinite-delay-1">
+                    <div class="w-10 h-[2px] bg-amber-300/80 mb-8"></div>
+                    <div>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white leading-snug">
+                            Запрет барьеров
+                        </h3>
+                        <p class="mt-3 font-light text-sm sm:text-base text-white/70 leading-relaxed">
+                            При найме, карьере и увольнении
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="glass-card p-8 sm:p-10 flex flex-col justify-between text-left float-infinite-delay-2">
+                    <div class="w-10 h-[2px] bg-emerald-400/80 mb-8"></div>
+                    <div>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white leading-snug">
+                            Защита материнства
+                        </h3>
+                        <p class="mt-3 font-light text-sm sm:text-base text-white/70 leading-relaxed">
+                            Безопасные условия и поддержка семьи
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="slide" data-index="6">
+            <div class="stagger-1 mb-10 sm:mb-14">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.3em] uppercase text-champagne">
+                    ИНФРАСТРУКТУРА СВОБОДЫ
+                </span>
+            </div>
+
+            <div class="stagger-2 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 w-full max-w-4xl">
+                <!-- Блок 1 -->
+                <div class="glass-card p-8 sm:p-12 text-center flex flex-col items-center justify-center float-infinite">
+                    <div class="font-display font-black text-7xl sm:text-8xl gradient-gold-white leading-none" data-count-prefix="×" data-count-target="3">
+                        ×3
+                    </div>
+                    <div class="accent-hairline my-6"></div>
+                    <div class="font-light text-base sm:text-lg text-white/80">
+                        Рост числа детсадов <span class="text-white/50">(18 000+)</span>
+                    </div>
+                </div>
+
+
+                <div class="glass-card p-8 sm:p-12 text-center flex flex-col items-center justify-center float-infinite-delay-1">
+                    <div class="font-display font-black text-4xl sm:text-5xl lg:text-6xl text-white leading-none flex items-center gap-3">
+                        <span class="text-white/45">27%</span>
+                        <span class="text-emerald-400 font-light">→</span>
+                        <span class="gradient-emerald-white" data-count-start="27" data-count-target="76" data-count-suffix="%">76%</span>
+                    </div>
+                    <div class="accent-hairline my-6"></div>
+                    <div class="font-light text-base sm:text-lg text-white/80">
+                        Охват дошкольным образованием
+                    </div>
+                </div></div>
+</section>
+
+        <section class="slide" data-index="7">
+            <div class="stagger-1 mb-8">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.28em] uppercase text-champagne">
+                    ВОПРОС 01 <span class="text-emerald-400 mx-1.5">•</span> КВОТЫ И МЕРИТОКРАТИЯ
+                </span>
+            </div>
+            <h2 class="stagger-2 font-display font-semibold text-center text-2xl sm:text-4xl md:text-[2.65rem] text-white leading-[1.35] max-w-4xl float-infinite">
+                Обязательная квота 40% в партиях и должность зама в госкомпаниях — это необходимый социальный лифт или риск поставить пол выше компетенций?
+            </h2>
+        </section>
+
+
+        <section class="slide" data-index="8">
+            <div class="stagger-1 mb-8">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.28em] uppercase text-champagne">
+                    ВОПРОС 02 <span class="text-emerald-400 mx-1.5">•</span> ГРАНИЦА ВРЕМЕННЫХ МЕР
+                </span>
+            </div>
+            <h2 class="stagger-2 font-display font-semibold text-center text-2xl sm:text-4xl md:text-[2.65rem] text-white leading-[1.35] max-w-4xl float-infinite">
+                Доля девушек в вузах уже выросла до 49%, а бюджет выделяет 200 млрд сумов в год на магистратуру. В какой момент эти льготы пора отменять?
+            </h2>
+        </section>
+
+
+        <section class="slide" data-index="9">
+            <div class="stagger-1 mb-8">
+                <span class="font-display font-semibold text-xs sm:text-sm tracking-[0.28em] uppercase text-champagne">
+                    ВОПРОС 03 <span class="text-emerald-400 mx-1.5">•</span> АВТОРИТЕТ В УПРАВЛЕНИИ
+                </span>
+            </div>
+            <h2 class="stagger-2 font-display font-semibold text-center text-2xl sm:text-4xl md:text-[2.65rem] text-white leading-[1.35] max-w-4xl float-infinite">
+                Более 2 000 женщин занимают руководящие посты в госорганах. В каких сферах женщине-руководителю до сих пор сложнее всего заслужить доверие команды и почему?
+            </h2>
+        </section>
+
+    </main>
+
+
+    <div class="bottom-progress-track">
+        <div id="bottomProgress" class="bottom-progress-fill"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
